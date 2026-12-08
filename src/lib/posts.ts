@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import remarkWikilink from "./remark-wikilink";
+import remarkCallout from "./remark-callout";
 import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 import remarkRehype from "remark-rehype";
@@ -179,6 +180,7 @@ export async function getPostBySlug(slug: string) {
 
   const processedContent = await remark()
     .use(remarkGfm)
+    .use(remarkCallout)
     .use(remarkWikilink, { map: wikilinkMap })
     .use(remarkImageSize)
     .use(remarkRehype, { allowDangerousHtml: true })
