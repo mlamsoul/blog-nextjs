@@ -26,7 +26,9 @@ export default async function Post({
   return (
     <div className="relative">
       <main className="min-w-0">
-        <h1 className="text-4xl font-bold mb-2">{post.title}</h1>
+        <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-2 break-words">
+          {post.title}
+        </h1>
         <p className="flex items-center gap-2 text-sm text-gray-500 mb-8">
           <span>
             Publié le{" "}

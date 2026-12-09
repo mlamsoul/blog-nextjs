@@ -10,6 +10,11 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Allow long URLs to wrap instead of overflowing the page */
+main a {
+  overflow-wrap: anywhere;
+}
+
 [data-rehype-pretty-code-figure] pre {
   padding: 1rem;
   border-radius: 0.5rem;
