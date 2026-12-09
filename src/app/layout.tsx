@@ -63,8 +63,8 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${cinzel.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-black text-gray-100">
-        <div className="flex-1 flex justify-center px-4 py-12">
-          <div className="w-full max-w-5xl bg-[#1a1a1a] rounded-xl shadow-xl px-8 py-10 min-h-screen">
+        <div className="flex-1 flex justify-center px-1 py-4 sm:px-4 sm:py-12">
+          <div className="w-full max-w-5xl bg-[#1a1a1a] rounded-xl shadow-xl px-4 py-6 sm:px-8 sm:py-10 min-h-screen">
             <Navbar />
             {children}
             <Footer />
